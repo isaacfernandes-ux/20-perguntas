@@ -1,0 +1,168 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+  }
+  
+  /* HEADER */
+  header {
+    background: linear-gradient(45deg, #4facfe, #00f2fe);
+    color: white;
+    text-align: center;
+    padding: 30px;
+  }
+  
+  /* NAV */
+  nav {
+    background: #222;
+    text-align: center;
+    padding: 10px;
+  }
+  nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+  }
+  nav a:hover {
+    color: #00f2fe;
+  }
+  
+  /* CARDS */
+  .card {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  
+  .center {
+    text-align: center;
+  }
+  
+  /* BOTÕES */
+  .btn {
+    background: green;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .hover-btn {
+    background: blue;
+    color: white;
+    padding: 10px;
+    transition: 0.4s;
+  }
+  .hover-btn:hover {
+    background: purple;
+  }
+  
+  /* FORM */
+  .form {
+    display: flex;
+    flex-direction: column;
+  }
+  .form input {
+    margin: 5px 0;
+    padding: 10px;
+  }
+  .form button {
+    margin-top: 10px;
+  }
+  
+  /* TABELA */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th {
+    background: #4facfe;
+    color: white;
+  }
+  td, th {
+    padding: 10px;
+    border: 1px solid #ddd;
+  }
+  
+  /* IMAGEM */
+  img {
+    border: 5px solid yellow;
+    border-radius: 10px;
+  }
+  
+  /* FLEX */
+  .layout {
+    display: flex;
+  }
+  .box {
+    width: 33%;
+    height: 100px;
+  }
+  .red {background: red;}
+  .blue {background: blue;}
+  .green {background: green;}
+  
+  /* BORDAS */
+  .borda {
+    border-top: 5px solid red;
+    border-right: 5px dashed blue;
+    border-bottom: 5px dotted purple;
+    border-left: 5px double green;
+    padding: 20px;
+  }
+  
+  /* GRADIENTE */
+  .gradiente {
+    height: 200px;
+    background: linear-gradient(to right, #ff6a00, #ee0979);
+  }
+  
+  /* BOTÃO INTERATIVO */
+  .interativo {
+    padding: 10px;
+    transition: 0.3s;
+  }
+  .interativo:hover {
+    transform: scale(1.2);
+  }
+  .interativo:active {
+    background: red;
+  }
+  
+  /* MODAL */
+  .modal-bg {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+  }
+  .modal {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  /* ANIMAÇÃO */
+  .animacao {
+    width: 100px;
+    height: 100px;
+    background: blue;
+    transition: 0.5s;
+  }
+  .animacao:hover {
+    transform: scale(1.5);
+  }
+  
+  /* FOOTER */
+  footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }
